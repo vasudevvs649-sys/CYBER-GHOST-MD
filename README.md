@@ -29,4 +29,4 @@ A feature-rich WhatsApp Multi-Device bot powered by Baileys with 40+ plugins, me
 
 ---
 
-© **RFK MD** | Developed & Maintained by **CyberGhost MD**
+© **RFK MD** | Developed & RFK chekuthan by **CyberGhost MD**
