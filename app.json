@@ -1,0 +1,165 @@
+{
+    "name": "RFK MD",
+    "version": "2.5.0",
+    "description": "RFK MD Multi Device whatsapp bot by CyberGhost MD",
+    "logo": "https://graph.org/file/58ea74675af7836579a3a.jpg",
+    "keywords": [
+        "nodejs",
+        "whatsapp",
+        "bot",
+        "rfk-md",
+        "cyberghost-md"
+    ],
+    "repository": "https://github.com/CyberGhost-MD/RFK-MD",
+    "website": "https://github.com/CyberGhost-MD/RFK-MD",
+    "success_url": "/",
+    "stack": "container",
+    "env": {
+        "BOT_INFO": {
+            "description": "botname;ownername;image url",
+            "required": true,
+            "value": "RFK MD;CyberGhost MD;https://graph.org/file/1506e5842805b0968c5cf.mp4"
+        },
+        "MENU_FONT": {
+            "description": "type;plugin name, have to be less than 35",
+            "required": false,
+            "value": "12;9"
+        },
+        "AUDIO_DATA": {
+            "description": "audio package name",
+            "required": true,
+            "value": "CyberGhost MD;RFK MD;https://graph.org/file/58ea74675af7836579a3a.jpg"
+        },
+        "WARN_COUNT": {
+            "description": "warn count",
+            "required": true,
+            "value": "3"
+        },
+        "MEDIA_DATA": {
+            "description": "media data that uses in list",
+            "required": true,
+            "value": "ʟɪꜱᴛ ᴍᴇɴᴜ;RFK MD;https://graph.org/file/58ea74675af7836579a3a.jpg"
+        },
+        "HANDLER": {
+            "description": "handler for bot. all so can be null or false",
+            "required": true,
+            "value": "null"
+        },
+        "SESSION_ID": {
+            "description": "RFKMD~ session id (optional if PAIRING_NUMBER is provided)",
+            "required": false
+        },
+        "WORK_TYPE": {
+            "description": "worker type public or private",
+            "required": true,
+            "value": "private"
+        },
+        "HEROKU_APP_NAME": {
+            "description": "heroku app name, same as above entered",
+            "required": true
+        },
+        "HEROKU_API_KEY": {
+            "description": "Heroku account api key, https://dashboard.heroku.com/account",
+            "required": true
+        },
+        "STICKER_PACKNAME": {
+            "description": "sticker package name",
+            "required": true,
+            "value": "RFK MD;CyberGhost MD"
+        },
+        "SUDO": {
+            "description": "owner number of the bot",
+            "required": false,
+            "value": "919074804172"
+        },
+        "ALLWAYS_ONLINE": {
+            "description": "show bot number last seen as online",
+            "required": false,
+            "value": "false"
+        },
+        "READ_MSG": {
+            "description": "Read all messages",
+            "required": false,
+            "value": "false"
+        },
+        "SAVE_STATUS": {
+            "description": "save all status message",
+            "required": false,
+            "value": "null"
+        },
+        "STATUS_VIEW": {
+            "description": "status views use true for view all status or use only-view=jid to only view given jid status or use not-view=jid to not view the one person status and view anothers",
+            "required": false,
+            "value": "false"
+        },
+        "REJECT_CALL": {
+            "description": "automatic reject call",
+            "required": true,
+            "value": "false"
+        },
+        "ERROR_MSG": {
+            "description": "send error messages to bot number",
+            "required": true,
+            "value": "false"
+        },
+        "BAN_CHATS": {
+            "description": "ban chat from useing bot value: jid1,jid2",
+            "required": false,
+            "value": ""
+        },
+        "STATUS_REPLY": {
+            "description": "Reply to status",
+            "required": false,
+            "value": "false"
+        },
+        "STATUS_REPLY_MSG": {
+            "description": "Status reply message to send",
+            "required": false,
+            "value": "*Nice Status Brother 🦫✨*"
+        },
+        "CMD_REACTION": {
+            "description": "react to commands",
+            "required": false,
+            "value": "false"
+        },
+        "OWNER_NAME": {
+            "description": "Bot Owner Name",
+            "required": false,
+            "value": "CyberGhost MD"
+        },
+        "BOT_NAME": {
+            "description": "Bot Name",
+            "required": false,
+            "value": "RFK MD"
+        },
+        "PAIRING_NUMBER": {
+            "description": "WhatsApp phone number with country code for Pairing Code (e.g., 919876543210)",
+            "required": false,
+            "value": "919074804172"
+        },
+        "OWNER_NUMBER": {
+            "description": "Primary Owner WhatsApp Number",
+            "required": false,
+            "value": "919074804172"
+        }
+    },
+    "addons": [
+        {
+            "plan": "heroku-postgresql"
+        }
+    ],
+    "buildpacks": [
+        {
+            "url": "https://github.com/heroku/heroku-buildpack-nodejs#latest"
+        },
+        {
+            "url": "https://github.com/jonathanong/heroku-buildpack-ffmpeg-latest.git"
+        }
+    ],
+    "formation": {
+        "worker": {
+            "quantity": 1,
+            "size": "basic"
+        }
+    }
+}

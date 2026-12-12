@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: rfk-md
+    branch: main
+    env: docker
+    dockerfilePath: Dockerfile
+    plan: free
+    autoDeploy: true
+    envVars:
+      - key: SESSION_ID
+        sync: false
+        required: false
+      - key: PAIRING_NUMBER
+        value: "919074804172"
+      - key: SUDO
+        value: "919074804172"
+      - key: BOT_NAME
+        value: "RFK MD"
+      - key: OWNER_NAME
+        value: "CyberGhost MD"
+      - key: DATABASE_URL
+        sync: false
+        required: true
