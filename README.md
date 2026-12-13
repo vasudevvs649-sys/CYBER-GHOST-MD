@@ -10,7 +10,7 @@ A feature-rich WhatsApp Multi-Device bot powered by Baileys with 40+ plugins, me
 
 1. Scan the QR code
     <br>
-<a href='https://rfk-session-code-io.onrender.com/' target="_blank"><img alt='SCAN QR' src='https://img.shields.io/badge/Scan_qr-100000?style=for-the-badge&logo=whatspp&logoColor=white&labelColor=black&color=black'/></a>
+<a href='https://rfk-session-code.onrender.com/' target="_blank"><img alt='SCAN QR' src='https://img.shields.io/badge/Scan_qr-100000?style=for-the-badge&logo=whatspp&logoColor=white&labelColor=black&color=black'/></a>
 
 ### Features & Setup
 
