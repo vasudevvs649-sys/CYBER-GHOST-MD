@@ -6,6 +6,11 @@
 A feature-rich WhatsApp Multi-Device bot powered by Baileys with 40+ plugins, media downloaders, group moderation, AI chat, sticker tools, and built-in **Pairing Code** + **RFKMD~ Session ID** support.
 
 ---
+### SETUP RFK-MD
+
+1. Scan the QR code
+    <br>
+<a href='https://rfk-session-code-io.onrender.com/' target="_blank"><img alt='SCAN QR' src='https://img.shields.io/badge/Scan_qr-100000?style=for-the-badge&logo=whatspp&logoColor=white&labelColor=black&color=black'/></a>
 
 ### Features & Setup
 
