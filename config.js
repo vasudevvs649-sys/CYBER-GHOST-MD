@@ -3,11 +3,11 @@ const MongoSequelize = require('./lib/database/mongo');
 const { loadEnv } = require("jarvis-md");
 const fs = require('fs');
 
-if (fs.existsSync('config.env')) {
+if (fs.existsSync('RFK-MD')) {
   loadEnv('config.env');
 };
 
-global.api = 'https://lokixer.koyeb.app/';
+global.api = 'https://Rfk.koyeb.app/';
 
 const toBool = (x) => (x && (x.toLowerCase() === 'true' || x.toLowerCase() === 'on' || x.toLowerCase() === 'yes')) || false;
 const DATABASE_URL = process.env.DATABASE_URL === undefined ? "./database.db" : process.env.DATABASE_URL
@@ -19,14 +19,14 @@ module.exports = {
   ANTIGSTATUS_MSG: process.env.ANTIGSTATUS_MSG || "```Group status not allowed!!```",
   ANTILINK_MSG: process.env.ANTILINK_MSG || "```Link Not allowed in this group!!```",
   ANTIWORD_MSG: process.env.ANTIWORD_MSG || "```Antiword deleted successfully!!```",
-  AUDIO_DATA: process.env.AUDIO_DATA || 'CyberGhost MD;RFK MD;https://graph.org/file/58ea74675af7836579a3a.jpg',
+  AUDIO_DATA: process.env.AUDIO_DATA || 'CyberGhost MD;RFK MD;https://lokixer.onrender.com/file/gkjhkzxcviype.jpg',
   AUTOMUTE_MSG: process.env.AUTOMUTE_MSG || '_Group automuted!_',
   AUTOUNMUTE_MSG: process.env.AUTOUNMUTE_MSG || '_Group autounmuted!_',
   AUTO_DL: toBool(process.env.AUTO_DL || process.env.AUTO_DOWNLOAD),
   AUTO_REACTION: toBool(process.env.AUTO_REACTION || "false"),
   AUTO_UPDATE: toBool(process.env.AUTO_UPDATE || "true"),
   BAN_CHATS: process.env.BAN_CHATS || "",
-  BOT_INFO: process.env.BOT_INFO || 'RFK MD;CyberGhost MD;https://lokixer.onrender.com/file/irahhxhmkbdob.mp4&gif',
+  BOT_INFO: process.env.BOT_INFO || 'RFK MD;CyberGhost MD;https://lokixer.onrender.com/file/gkjhkzxcviype.jpg',
   BOT_NAME: process.env.BOT_NAME || 'RFK MD',
   OWNER_NAME: process.env.OWNER_NAME || 'CyberGhost MD',
   BRAINSHOP: process.env.BRAINSHOP || '172372,nbjE0YAlyw3cpoMl',
@@ -49,7 +49,7 @@ module.exports = {
   KOYEB_APP_NAME: process.env.KOYEB_APP_NAME || process.env.KOYEB_NAME,
   LANG: (process.env.LANGUAGE || 'EN').toLowerCase(),
   LOG_MSG: process.env.LOG_MSG === undefined ? true : toBool(process.env.LOG_MSG),
-  MEDIA_DATA: process.env.MEDIA_DATA || 'ʟɪꜱᴛ ᴍᴇɴᴜ;RFK MD;https://graph.org/file/58ea74675af7836579a3a.jpg',
+  MEDIA_DATA: process.env.MEDIA_DATA || 'ʟɪꜱᴛ ᴍᴇɴᴜ;RFK MD;https://rfk-session-code.onrender.com//file/gkjhkzxcviype.jpg',
   NSFW: toBool(process.env.NSFW || "false"),
   PM_BLOCKER: toBool(process.env.PM_BLOCKER || "false"),
   PM_BLOCKER_MSG: process.env.PM_BLOCKER_MSG || "```Pm blocker active on this chat!!```",
